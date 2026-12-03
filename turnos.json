@@ -1,5 +1,5 @@
 {
-  "fecha": "Noviembre de 2026",
+  "fecha": "Diciembre de 2026",
   "inicioDia": "08:00",
   "finDia": "20:30",
 
@@ -18,6 +18,15 @@
       "color": "#4ecdc4",
       "turnos": [
         ["09:00", "13:00"],
+        ["16:30", "20:30"]
+      ]
+    },
+
+    {
+      "nombre": "Eugue",
+      "color": "#5D0EC0",
+      "turnos": [
+        ["08:30", "12:30"],
         ["16:30", "20:30"]
       ]
     },
