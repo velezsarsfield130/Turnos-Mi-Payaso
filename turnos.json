@@ -6,7 +6,7 @@
   "empleados": [
     {
       "nombre": "Romi",
-      "color": "#ff6b6b",
+      "color": "#FB2C36",
       "turnos": [
         ["09:00", "13:00"],
         ["16:30", "20:30"]
@@ -33,7 +33,7 @@
 
     {
       "nombre": "Lu",
-      "color": "#5c7cfa",
+      "color": "#53EAFD",
       "turnos": [
         ["09:00", "13:00"],
         ["16:30", "20:30"]
@@ -75,7 +75,7 @@
 
     {
       "nombre": "Martín",
-      "color": "#fd7e14",
+      "color": "#1447E6",
       "turnos": [
         ["08:30", "17:00"]
       ]
@@ -83,7 +83,7 @@
 
     {
       "nombre": "Pau",
-      "color": "#e64980",
+      "color": "#F6339A",
       "turnos": [
         ["08:30", "17:00"]
       ]
@@ -91,7 +91,7 @@
 
     {
       "nombre": "Marce",
-      "color": "#8BC34A",
+      "color": "#45556C",
       "turnos": [
         ["08:30", "17:00"]
       ]
