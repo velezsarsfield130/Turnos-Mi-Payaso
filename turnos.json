@@ -51,7 +51,7 @@
     
     {
       "nombre": "Rosi",
-      "color": "#D84315",
+      "color": "#8BF0FE",
       "turnos": [
         ["12:30", "20:30"]
       ]
@@ -67,7 +67,7 @@
 
     {
       "nombre": "Ara",
-      "color": "#20c997",
+      "color": "#FF8904",
       "turnos": [
         ["08:30", "17:00"]
       ]
